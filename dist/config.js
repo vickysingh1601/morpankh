@@ -38,7 +38,7 @@ globalThis.WEDDING = {
     columnWidth: 540,
   },
   motion: { enabled: true, stars: 145, petals: 16, coverSpeed: 1, letterDelayMs: 55 },
-  music: { enabled: true, file: "assets/moonlight.mp3", volume: 0.45, playOnOpen: true },
+  music: { enabled: true, file: "assets/ullam_paadum.mp3", volume: 0.45, playOnOpen: true },
   artwork: {
     leftHand: "assets/krishna.webp",
     rightHand: "assets/radha.webp",
