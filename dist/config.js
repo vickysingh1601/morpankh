@@ -10,6 +10,11 @@ globalThis.WEDDING = {
   timezoneOffset: "+05:30",
   city: "Ujjain",
   publicURL: "", // Published guest URL, or leave blank to use the current page.
+  sharePreview: {
+    image: "assets/share.jpg",
+    title: "{couple} · Wedding Invitation",
+    description: "Join us on {date} in {city}. Tap to open the invitation.",
+  },
   sections: {
     blessing: true,
     couple: true,
