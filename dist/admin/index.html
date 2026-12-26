@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#070b26" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Guest replies</title>
+    <link rel="icon" href="/assets/feather.webp" />
+    <link rel="stylesheet" href="/admin/admin.css" />
+    <script defer src="/config.js"></script>
+    <script defer src="/admin/admin.js"></script>
+  </head>
+  <body>
+    <form id="login" hidden>
+      <h1>Guest replies</h1>
+      <label>Password <input name="password" type="password" autocomplete="current-password" required /></label>
+      <button class="primary">Open</button>
+      <p class="error" role="alert"></p>
+    </form>
+
+    <main hidden>
+      <header>
+        <h1>Guest replies</h1>
+        <button id="refresh">Refresh</button>
+        <button id="logout">Sign out</button>
+      </header>
+      <p id="notice" class="error" role="alert"></p>
+      <dl id="totals"></dl>
+      <section id="functions">
+        <h2>People per function</h2>
+        <ul></ul>
+      </section>
+      <div id="tools">
+        <input id="search" type="search" placeholder="Search name, phone or message" aria-label="Search replies" />
+        <select id="filter" aria-label="Filter replies">
+          <option value="">All replies</option>
+          <option value="yes">Coming</option>
+          <option value="no">Not coming</option>
+          <option value="repeat">Possible repeats</option>
+        </select>
+        <button id="csv">Download CSV</button>
+        <button id="add" class="primary">Add reply</button>
+      </div>
+      <p id="count" role="status"></p>
+      <ul id="list"></ul>
+    </main>
+
+    <dialog>
+      <form id="editor">
+        <h2></h2>
+        <label>Name <input name="name" maxlength="110" required /></label>
+        <label>Coming?
+          <select name="attendance"><option value="yes">Yes</option><option value="no">No</option></select>
+        </label>
+        <div id="coming">
+          <label>Number of people <input name="guests" type="number" min="1" step="1" required /></label>
+          <fieldset><legend>Functions</legend></fieldset>
+        </div>
+        <label>Phone <input name="phone" type="tel" maxlength="32" /></label>
+        <label>Message <textarea name="message" rows="3" maxlength="900"></textarea></label>
+        <p class="error" role="alert"></p>
+        <div class="buttons">
+          <button type="button" id="delete" class="danger">Delete</button>
+          <button type="button" id="cancel">Cancel</button>
+          <button class="primary">Save</button>
+        </div>
+      </form>
+    </dialog>
+    <noscript>Please enable JavaScript.</noscript>
+  </body>
+</html>

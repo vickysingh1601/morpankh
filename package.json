@@ -1,0 +1,13 @@
+{
+  "name": "morpankh-wedding",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {"node": "22.x"},
+  "scripts": {
+    "start": "node server.mjs",
+    "preview": "node preview.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "export": "node export.mjs"
+  }
+}

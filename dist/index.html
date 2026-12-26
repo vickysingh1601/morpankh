@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#070b26" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Wedding Invitation</title>
+    <link rel="icon" href="assets/feather.webp" />
+    <link
+      rel="preload"
+      href="assets/fonts/cormorant-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="assets/fonts/pinyon.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="config.js"></script>
+    <script defer src="invitation.js"></script>
+    <script defer src="interactions.js"></script>
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <div class="cloud"></div>
+      <canvas id="stars"></canvas>
+    </div>
+    <div class="moon" aria-hidden="true"></div>
+    <div id="cover"></div>
+    <main hidden tabindex="-1"></main>
+    <div id="controls" hidden></div>
+    <noscript>Please enable JavaScript to open this invitation.</noscript>
+  </body>
+</html>
