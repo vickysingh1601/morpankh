@@ -119,7 +119,7 @@ globalThis.WEDDING = {
     {
       name: "Ring Ceremony & Pre-Reception",
       date: "2027-01-31",
-      time: "17:00",
+      time: "11:00",
       onwards: true,
       venue: "engagement",
       art: "assets/events/rings.webp",
